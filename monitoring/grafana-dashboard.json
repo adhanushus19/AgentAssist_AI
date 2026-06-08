@@ -1,0 +1,23 @@
+{
+  "title": "Support Copilot Overview",
+  "panels": [
+    {
+      "title": "Request Rate",
+      "type": "timeseries",
+      "targets": [
+        {
+          "expr": "sum(rate(support_copilot_requests_total[5m])) by (path)"
+        }
+      ]
+    },
+    {
+      "title": "Latency",
+      "type": "timeseries",
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum(rate(support_copilot_request_latency_seconds_bucket[5m])) by (le, path))"
+        }
+      ]
+    }
+  ]
+}

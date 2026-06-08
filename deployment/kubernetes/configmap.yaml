@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: support-copilot-config
+  namespace: support-copilot
+data:
+  SUPPORT_COPILOT_ENVIRONMENT: "production"
+  SUPPORT_COPILOT_VECTOR_STORE_PROVIDER: "chroma"
+  SUPPORT_COPILOT_LLM_PROVIDER: "openai"
+  SUPPORT_COPILOT_EMBEDDING_PROVIDER: "openai"

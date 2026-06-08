@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: support-copilot
+  namespace: support-copilot
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: support-copilot
+  template:
+    metadata:
+      labels:
+        app: support-copilot
+    spec:
+      containers:
+        - name: app
+          image: support-copilot:latest
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: support-copilot-config

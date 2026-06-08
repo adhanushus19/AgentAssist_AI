@@ -1,0 +1,14 @@
+[
+  {
+    "customer_id": "cust-001",
+    "issue": "Invoice amount appears incorrect and needs finance review.",
+    "expected_intent": "billing",
+    "expected_escalation": "billing_team"
+  },
+  {
+    "customer_id": "cust-001",
+    "issue": "Users are blocked by SSO login latency in production.",
+    "expected_intent": "technical_issue",
+    "expected_escalation": "incident_management"
+  }
+]
